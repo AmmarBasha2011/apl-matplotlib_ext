@@ -1652,7 +1652,6 @@ MATPLOTLIB_EXT_FUNCS = {
     "ماتبلوتليب_ديسيمال_كونفيرتير_حوّل": "matplotlib.units.DecimalConverter.convert",
     "ماتبلوتليب_ديلتا": "matplotlib.backends.backend_pdf.GraphicsContextPdf.delta",
     "ماتبلوتليب_ديمينسين": "matplotlib.bezier.BezierSegment.dimension",
-    "ماتبلوتليب_راد_فن": "matplotlib.testing.jpl_units.UnitDblConverter.rad_fn",
     "ماتبلوتليب_رادي": "matplotlib.patches.Annulus.radii",
     "ماتبلوتليب_رادي_بوتونس": "matplotlib.widgets.RadioButtons",
     "ماتبلوتليب_رادي_بوتونس_امسح": "matplotlib.widgets.RadioButtons.clear",
