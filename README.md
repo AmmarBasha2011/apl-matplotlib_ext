@@ -1668,7 +1668,6 @@ pip install matplotlib
 | `ماتبلوتليب_ديسيمال_كونفيرتير_حوّل` | `matplotlib.units.DecimalConverter.convert` | دالة |
 | `ماتبلوتليب_ديلتا` | `matplotlib.backends.backend_pdf.GraphicsContextPdf.delta` | دالة |
 | `ماتبلوتليب_ديمينسين` | `matplotlib.bezier.BezierSegment.dimension` | دالة |
-| `ماتبلوتليب_راد_فن` | `matplotlib.testing.jpl_units.UnitDblConverter.rad_fn` | دالة |
 | `ماتبلوتليب_رادي` | `matplotlib.patches.Annulus.radii` | دالة |
 | `ماتبلوتليب_رادي_بوتونس` | `matplotlib.widgets.RadioButtons` | دالة |
 | `ماتبلوتليب_رادي_بوتونس_امسح` | `matplotlib.widgets.RadioButtons.clear` | دالة |
