@@ -1,3 +1,5 @@
+Last updated: 2026-11-30
+
 # مكتبة matplotlib_ext للغة APL
 
 كلمات عربية للغة APL تلف matplotlib.
